@@ -1,0 +1,16 @@
+{
+    "caption":  "Sparse instrumental ambient piano at a slow walking tempo, felt piano with soft low strings, single held notes answered by airy pads, wide reverb, no drums, no vocals, gentle unresolved ending.",
+    "duration":  10,
+    "bpm":  92,
+    "keyscale":  "D minor",
+    "timesignature":  "4",
+    "seeds":  [
+                  11
+              ],
+    "thinking":  false,
+    "steps":  8,
+    "shift":  3.0,
+    "offload":  false,
+    "dit":  "acestep-v15-turbo",
+    "lm":  "acestep-5Hz-lm-1.7B"
+}

@@ -1,0 +1,147 @@
+[
+  {
+    "path": "acestep-v15-turbo/model.safetensors",
+    "size": 4787825604,
+    "bucket": 0
+  },
+  {
+    "path": "acestep-5Hz-lm-1.7B/model.safetensors",
+    "size": 3708521528,
+    "bucket": 1
+  },
+  {
+    "path": ".gitattributes",
+    "size": 2961,
+    "bucket": 2
+  },
+  {
+    "path": "Qwen3-Embedding-0.6B/added_tokens.json",
+    "size": 707,
+    "bucket": 2
+  },
+  {
+    "path": "Qwen3-Embedding-0.6B/chat_template.jinja",
+    "size": 4116,
+    "bucket": 2
+  },
+  {
+    "path": "Qwen3-Embedding-0.6B/config.json",
+    "size": 1359,
+    "bucket": 2
+  },
+  {
+    "path": "Qwen3-Embedding-0.6B/merges.txt",
+    "size": 1671853,
+    "bucket": 2
+  },
+  {
+    "path": "Qwen3-Embedding-0.6B/model.safetensors",
+    "size": 1191586416,
+    "bucket": 2
+  },
+  {
+    "path": "Qwen3-Embedding-0.6B/special_tokens_map.json",
+    "size": 613,
+    "bucket": 2
+  },
+  {
+    "path": "Qwen3-Embedding-0.6B/tokenizer.json",
+    "size": 11423705,
+    "bucket": 2
+  },
+  {
+    "path": "Qwen3-Embedding-0.6B/tokenizer_config.json",
+    "size": 5404,
+    "bucket": 2
+  },
+  {
+    "path": "Qwen3-Embedding-0.6B/vocab.json",
+    "size": 2776833,
+    "bucket": 2
+  },
+  {
+    "path": "README.md",
+    "size": 5496,
+    "bucket": 2
+  },
+  {
+    "path": "acestep-5Hz-lm-1.7B/added_tokens.json",
+    "size": 2217787,
+    "bucket": 2
+  },
+  {
+    "path": "acestep-5Hz-lm-1.7B/chat_template.jinja",
+    "size": 4168,
+    "bucket": 2
+  },
+  {
+    "path": "acestep-5Hz-lm-1.7B/config.json",
+    "size": 1385,
+    "bucket": 2
+  },
+  {
+    "path": "acestep-5Hz-lm-1.7B/merges.txt",
+    "size": 1671853,
+    "bucket": 2
+  },
+  {
+    "path": "acestep-5Hz-lm-1.7B/special_tokens_map.json",
+    "size": 1824199,
+    "bucket": 2
+  },
+  {
+    "path": "acestep-5Hz-lm-1.7B/tokenizer.json",
+    "size": 24321939,
+    "bucket": 2
+  },
+  {
+    "path": "acestep-5Hz-lm-1.7B/tokenizer_config.json",
+    "size": 14072925,
+    "bucket": 2
+  },
+  {
+    "path": "acestep-5Hz-lm-1.7B/vocab.json",
+    "size": 2776833,
+    "bucket": 2
+  },
+  {
+    "path": "acestep-v15-turbo/config.json",
+    "size": 1968,
+    "bucket": 2
+  },
+  {
+    "path": "acestep-v15-turbo/configuration_acestep_v15.py",
+    "size": 13130,
+    "bucket": 2
+  },
+  {
+    "path": "acestep-v15-turbo/modeling_acestep_v15_turbo.py",
+    "size": 96036,
+    "bucket": 2
+  },
+  {
+    "path": "acestep-v15-turbo/silence_latent.pt",
+    "size": 3841215,
+    "bucket": 2
+  },
+  {
+    "path": "config.json",
+    "size": 1968,
+    "bucket": 2
+  },
+  {
+    "path": "configuration.json",
+    "size": 74,
+    "bucket": 2
+  },
+  {
+    "path": "vae/config.json",
+    "size": 425,
+    "bucket": 2
+  },
+  {
+    "path": "vae/diffusion_pytorch_model.safetensors",
+    "size": 337431388,
+    "bucket": 2
+  }
+]

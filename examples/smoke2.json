@@ -1,0 +1,14 @@
+{
+  "caption": "Warm felt piano ostinato with a soft string pad, gentle and unhurried, sparse pulse, intimate room, calm instrumental, open tail, no drums, no vocals",
+  "duration": 10,
+  "bpm": 92,
+  "keyscale": "D minor",
+  "timesignature": "4",
+  "seeds": [11],
+  "thinking": true,
+  "steps": 8,
+  "shift": 3.0,
+  "offload": true,
+  "dit": "acestep-v15-turbo",
+  "lm": "acestep-5Hz-lm-0.6B"
+}
